@@ -22,7 +22,7 @@
       app.innerHTML = `<div class="card" style="max-width:380px;margin:40px auto"><h2 style="margin-top:0">Administrator login</h2>
         <label>Email</label><input id="u" type="email" autocomplete="username"><label>Password</label><input id="p" type="password" autocomplete="current-password">
         <div class="err" id="e">${esc(msg)}</div><button class="go" id="b" style="width:100%">Log in</button>
-        <p class="note" style="text-align:center;margin:14px 0 0">No admin yet? Create one in Supabase (SETUP.md, step 5).</p></div>`;
+        <p class="note" style="text-align:center;margin:14px 0 0">No admin yet? Create one in Supabase.</p></div>`;
       const go = async () => {
         try { await login('admin', $('#u').value, $('#p').value); boot(); }
         catch (x) { $('#e').textContent = nice(x); }
